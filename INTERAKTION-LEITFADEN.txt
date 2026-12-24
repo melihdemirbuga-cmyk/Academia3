@@ -1,0 +1,42 @@
+ACADEMIA BERLIN – DEIN WEG. DEIN BERLIN.
+THE INTERACTIVE JOURNEY • 24.12.2026
+Interne Arbeitsnotiz – nicht in das öffentliche Repository übernehmen.
+
+Grundlage
+Academia-Berlin-Uebersichtlich.zip sowie die drei im aktuellen Auftrag gelieferten Chat-Exporte und die visuellen letzten Sekunden des ersten Videos. Die Website ist keine Kopie eines dort gezeigten Projekts.
+
+Umsetzung
+1. Start: Großformatige bestehende Fotos, dezente räumliche Reaktion auf Zeigerbewegung, scrollabhängige Weglinie mit Papierflieger, Seitenfortschritt und an großen Bildschirmen klickbare Abschnittsmarken. Die ursprünglichen drei Szenen und Menüfunktionen bleiben erhalten.
+2. Entdeckungsreise: freiwilliger bildschirmfüllender Rundgang in fünf Stationen. Direkte Auswahl, Regler, Pfeile, Wisch- und Tastaturbedienung. Alle Stationen verweisen auf bestehende Angebote. Übersetzte Rundgang-Beschriftungen in DE/EN/TR.
+3. Angebote: visuelle, filterbare Fotowelt aus vorhandenen Vereinsbereichen, Vorschau und Direktlink. Keine geografische Karte; klassische Angebotsliste bleibt.
+4. Unterseiten: Lesefortschritt, aufklappbare Abschnittsnavigation wo sinnvoll, vergrößerbare Bilder mit Bildunterschrift, reduzierte Bewegung, optionale sitzungsbezogene Merkliste. Keine Serverübertragung dieser Merkliste. Bestehende externe Empfehlungen lassen sich bei umfangreichen Listen filtern; die Originalverweise bleiben.
+5. Projektseite: Filter für Bildung, Medien, Engagement. Lerncafé ist weiterhin abgeschlossen. Bestehendes Spiel und Quiz bleiben; zusätzlich optionale Mathe-Wochenaufgabe (rechnerisch automatisch erzeugt), Filmstreifen zu bereits bekannten Freizeitaktivitäten und Abschnittsnavigation. Keine neue Anmeldung.
+6. Berichte: Bilder in drei aufklappbaren Bereichsrückblicken, alle drei auf einmal öffnen oder schließen, chronologische Wegmarken und Jahresfilter. Plakatarchiv und Blog behalten die vorhandene Suche. Alle PDF-Dateien unverändert.
+7. Lern-Tools: Studienstart-Checkliste und Lesezeit-Timer als freiwillige digitale Hilfen. Keine Eingaben an den Verein, keine erfundenen neuen Angebote, keine Accounts.
+8. Technik: Vanilla JS und CSS, keine neuen externen Abhängigkeiten. Progressive Enhancement, natürliche Scrollbewegung, keine automatische Wiedergabe oder erzwungene Spielmechanik. Systempräferenz für reduzierte Bewegung und Sitzungseinstellung im Fußbereich. Neue Komponenten: reise.js / reise.css.
+
+Gestaltungsreferenzen (nur Inspiration und technische Erläuterungen):
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations
+https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/scroll-entry-exit-effects
+https://www.w3.org/WAI/WCAG22/Techniques/css/C39.html
+https://gsap.com/docs/v3/Plugins/ScrollToPlugin/
+https://rickcreates.com/design/r/2023-10-02-lusion-v3
+https://www.youtube.com/watch?v=-TwPpdCx1uE
+https://www.youtube.com/watch?v=VxMBBIkAjkc
+Die dort beschriebenen Prinzipien (Scroll-Fortschritt, Bildsequenzen als dramaturgische Mittel, gezielte Zustandsübergänge) wurden eigenständig auf vorhandene Academia-Inhalte übertragen. Keine fremden Videos oder Musik eingebettet.
+
+Prüfung
+Statischer Vergleich aller 44 HTML-Dateien mit dem Vorgänger: vorhandene Texte unverändert, 41 Inhaltsseiten plus drei alte Weiterleitungen. Alle 23 PDFs bytegleich. Lokale Verweise, deklarierte Assets und JS-Syntax geprüft. Ein vollwertiger Browser und ein echter visueller Mobiltest waren in der Ausführungsumgebung nicht verfügbar; deshalb vor dem Live-Upload die nachfolgende Checkliste testen. Keine behaupteten Messwerte für Core Web Vitals oder WCAG-Konformität.
+
+Test-Checkliste nach Upload auf Testbranch/GitHub Pages:
+- Start auf Desktop und Smartphone: drei Fotos, Scroll-Markierungen, Rundgang öffnen/schließen, Stationen wechseln, Regler, Links, Sprachen und Angebotsfinder.
+- Angebote: jedes Foto auswählen, Themenfilter, Vorschau, herkömmliche Linkliste.
+- Unterseiten: Abschnittsnavigation, Bildansicht, Empfehlungen, Merkliste (innerhalb derselben Browsersitzung), Bewegung aus.
+- Lerncafé: Papierflieger, Quiz, Filmstreifen, Wochenaufgabe.
+- Lesepass: Timer starten, pausieren und zurücksetzen. Studienstart: Checkliste.
+- Berichte: Bereich aufklappen, alle drei öffnen, alte Adressen und PDF-Links testen.
+- Blog / Plakate: Suche, Jahresauswahl, Galerie, Original-PDF.
+- Datenschutzredaktion: Einstellung und Merkliste verwenden ausschließlich browserlokalen sessionStorage, keine neue Übertragung. Bei Bedarf den entsprechenden Hinweis in der Datenschutzerklärung vor Veröffentlichung ergänzen.
+- Keine neue Website veröffentlichen, bevor Vereinsleitung die Darstellung und die bestehende Datenschutzerklärung bestätigt.
+
+Nur Dateien unter webseite veröffentlichen. Andere Dateien in diesem ZIP sind interne Redaktionshilfen.

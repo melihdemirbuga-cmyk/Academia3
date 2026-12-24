@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091a25">
+<title>Mosaikwerkstatt · Academia Berlin</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="mosaik.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+ <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol>
+ <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zm1 3h4m-3 2h2"/></symbol>
+ <symbol id="left" viewBox="0 0 24 24"><path d="M5 11a7.5 7.5 0 1 1 3 8M2 5l2 7 7-2"/></symbol>
+ <symbol id="spark" viewBox="0 0 24 24"><path d="M9 4q0 8-7 9 7 1 7 9 1-8 8-9-7-1-8-9ZM18 1v7m-3.5-3.5h7M19 16v5m-2.5-2.5h5"/></symbol>
+ <symbol id="disk" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 2v13m-5-5 5 5 5-5"/></symbol>
+ <symbol id="rotate" viewBox="0 0 24 24"><path d="M6 9C-1 11-2 17 10 18s17-7 8-9M5 5l2 4-4 3M12 4v9"/></symbol>
+ <symbol id="star" viewBox="0 0 24 24"><path d="m12 1 3 4h4v4l4 3-4 3v4h-4l-3 4-3-4H5v-4l-4-3 4-3V5h4Z"/><circle cx="12" cy="12" r="3"/></symbol>
+ <symbol id="wave" viewBox="0 0 24 24"><path d="m2 6 6 6 8-8 6 6M2 12l6 6 8-8 6 6M2 18l6 5 8-7 6 6"/></symbol>
+ <symbol id="petal" viewBox="0 0 24 24"><path d="M12 12Q-5 12 4 4q8-8 8 8 0-16 8-8 9 8-8 8 17 0 8 8-8 8-8-8 0 16-8 8-9-8 8-8Z"/></symbol>
+</svg>
+<header>
+ <a class="brand" href="index.html"><img src="assets/logo.png" alt="Academia Berlin" width="250" height="65"></a>
+ <nav><a id="return" href="index.html#werkstatt"><svg><use href="#back"/></svg><span data-i="back">Zur Startseite</span></a>
+ <select id="lang" aria-label="Sprache"><option value="de">DE</option><option value="en">EN</option><option value="tr">TR</option></select></nav>
+</header>
+<main>
+ <div class="heading">
+ <div class="tag"><svg><use href="#spark"/></svg><span data-i="studio">Mosaikwerkstatt</span></div>
+ <h1><span data-i="h">Dein Licht.</span> <em data-i="h2">Deine Farben.</em></h1>
+ <p data-i="intro">Wähle eine Farbe und tippe auf das Glas. Ziehe die Lampe zur Seite, um sie zu drehen.</p>
+ </div>
+ <section class="scene">
+  <div id="object">
+  <canvas width="900" height="950" id="lamp" tabindex="0" role="application" aria-describedby="instruction" aria-label="Mosaiklampe"></canvas>
+  <div id="mark" hidden></div></div>
+  <div class="bar">
+  <button id="ccw" class="icon flip"><svg><use href="#left"/></svg></button>
+  <button id="light" aria-pressed="true"><svg><use href="#bulb"/></svg><span data-i="light">Licht</span><i></i></button>
+  <button id="cw" class="icon"><svg><use href="#left"/></svg></button>
+  </div>
+ </section>
+ <div class="controls">
+  <div class="row"><h2 data-i="pattern">Muster</h2><div class="pair"><button id="undo" class="icon" disabled><svg><use href="#left"/></svg></button><button id="redo" class="icon flip" disabled><svg><use href="#left"/></svg></button></div></div>
+  <div id="patterns" class="options">
+    <button aria-pressed="true"><svg><use href="#star"/></svg><span data-i="stars">Sterne</span></button>
+    <button aria-pressed="false"><svg><use href="#wave"/></svg><span data-i="waves">Wellen</span></button>
+    <button aria-pressed="false"><svg><use href="#petal"/></svg><span data-i="bloom">Blüten</span></button>
+  </div>
+  <div class="row color-row"><h2 data-i="glass">Glasfarbe</h2><span id="value"></span></div>
+  <div id="palette"></div>
+  <div class="row effect"><span data-i="apply">Färben</span><div class="options mode"><button aria-pressed="true" id="repeat" data-i="repeat">Rundum</button><button id="single" aria-pressed="false" data-i="single">Ein Stein</button></div></div>
+  <div class="actions">
+   <button id="mix"><svg><use href="#spark"/></svg><span data-i="mix">Überrasch mich</span></button>
+   <button id="save"><svg><use href="#disk"/></svg><span data-i="save">Hintergrund speichern</span></button>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p class="sr" id="instruction" data-i="keys"></p>
+  <noscript>Bitte aktiviere JavaScript, um die Lampe zu gestalten.</noscript>
+ </div>
+</main>
+<footer><span id="footerText" data-i="footer">Dein Entwurf bleibt in diesem Browser.</span><a id="archive" href="lerncafe.html#aktivitaeten" data-i="archive">Zum Workshop im Lerncafé-Rückblick ↗</a></footer>
+<script src="glas.js"></script>
+<script src="mosaik.js"></script>
+</body></html>

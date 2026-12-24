@@ -1,0 +1,19 @@
+ACADEMIA BERLIN · MOSAIKWERKSTATT
+
+Einstieg
+Entpacke das Archiv vollständig. Öffne webseite/index.html und scrolle bis unter die 3D-Szenen. Über das Menü „Projekte“ kommst du direkt zur Mosaikwerkstatt. Du kannst auch webseite/mosaik.html öffnen. Für eine Veröffentlichung nur den Inhalt von webseite/ verwenden.
+
+Gestalten
+Wähle ein Muster und eine Glasfarbe. Tippe auf die Lampe, um ein Motiv rundum zu färben. Mit „Ein Stein“ bearbeitest du nur das gewählte Stück. Ziehe seitlich, um auch die Rückseite zu erreichen. Die runden Pfeile unter der Lampe drehen das Glas. Der Lichtschalter zeigt den Unterschied zwischen beleuchtetem und dunklem Glas.
+
+Alle drei Muster behalten ihre eigene Farbgebung. Die Pfeile neben „Muster“ machen bis zu 36 Schritte rückgängig oder wiederholen sie. „Überrasch mich“ verteilt eine neue Farbkombination. „Hintergrund speichern“ erzeugt ein PNG im Hochformat mit 1440 × 2560 Pixeln, einschließlich der aktuellen Drehung und Lichtstimmung.
+
+Tastatur
+Mit Tab zur Lampe wechseln, mit den Pfeiltasten einen Stein wählen, mit der Leertaste oder Enter färben. A und D drehen das Glas. Strg oder Cmd und Z macht einen Schritt rückgängig. Mit Umschalt wird er wiederholt.
+
+Datenschutz und Technik
+Muster, Farbverteilung, Licht und Drehwinkel werden, soweit verfügbar, lokal im Browser unter academia.mosaik.1 gespeichert. Der Verlauf wird beim Verlassen der Seite verworfen. Lokale Dateien und private Browserfenster können den Speicher einschränken. In diesem Fall das eigene Bild rechtzeitig herunterladen. Es gibt keine Übertragung der Entwürfe an den Verein.
+
+Das gewölbte Lampenglas wird über eine mathematische Projektion in Canvas dargestellt. Die Werkstatt benötigt weder WebGL noch einen externen Dienst. Die fünf bestehenden 3D-Modelle der Startseite bleiben erhalten.
+
+Die Redaktionshinweise zur Vorgängerversion stehen in den übrigen Textdateien. Die Werkstatt wurde mit Grafik- und Bedienungstests geprüft. Ein Sichttest im Live-Browser war in der Entwicklungsumgebung nicht verfügbar.

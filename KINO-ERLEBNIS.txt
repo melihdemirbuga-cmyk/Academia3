@@ -1,0 +1,34 @@
+ACADEMIA BERLIN – FLUGPOST
+====================
+
+Entpacke die Dateien vollständig und öffne webseite/index.html in einem aktuellen Browser mit JavaScript. Alle Daten für die Modelle liegen lokal vor. Für GitHub Pages gehört nur der Inhalt von webseite/ in den Veröffentlichungsordner. Die Redaktionsunterlagen bleiben intern.
+
+Auf der Startseite
+------------------
+Scrolle in beide Richtungen, wähle ein Kapitel oder ziehe den Fortschrittsregler. Auf der Startseite passen sich die Übergänge der Scrollgeschwindigkeit an. Die Modelle bewegen sich im Stillstand sanft weiter. Ziehe mit der Maus oder einem Finger seitlich über ein Modell, um es zu drehen.
+
+„Rundflug starten“ begleitet dich in etwa 17 Sekunden durch alle fünf Kapitel. Während des Rundflugs beendet die Stopptaste die automatische Fahrt. Wenn du selbst scrollst, die Seite berührst oder ein Kapitel auswählst, kannst du direkt übernehmen. Die automatische Fahrt wird nur auf Anforderung gestartet.
+
+Ein Tipp auf das jeweilige Modell oder die farbige Schaltfläche löst die Aktion aus. Im ersten Kapitel startet der Flug, im zweiten blätterst du im Ideenbuch. Danach kannst du den Ball springen oder die Kompassnadel kreisen lassen. Im letzten Kapitel „Mitgestalten“ führt „Postkarte machen“ zur Flugpost. Die Kamera des Geräts wird dafür nicht benötigt.
+
+Deine Flugpost
+--------------
+Wähle eines von fünf Motiven über die Pfeile. Trage bei Bedarf eine kurze persönliche Zeile ein. Ohne Eingabe erscheint ein Vorschlag. Das Bild wird als PNG mit 1080 × 1350 Pixeln auf deinem Gerät erstellt. Es findet kein Versand statt. Die Eingabe wird beim Schließen des Fensters verworfen. Auch ohne den Rundflug findest du „Berlin-Postkarte gestalten“ auf der Startseite im Bereich für eigene Ideen.
+
+Die Bilder basieren auf den vorhandenen KI-Symbolbildern und den fünf überarbeiteten Modellen. Die Bilddatei abzuege.js wird erst beim Öffnen der Postkarten geladen und muss mit hochgeladen werden.
+
+Großansicht
+-----------
+„3D erkunden“ öffnet das ausgewählte Modell. Mit den Pfeilschaltflächen oben wechselst du zwischen Papierflieger, Ideenbuch, Basketball, Kompass und Sofortbildkamera. Über den farbigen Link unten gelangst du zum passenden Angebot.
+
+Ziehe zum Drehen oder Kippen. Die Pfeiltasten ändern die Blickrichtung. Plus und Minus ändern die Größe. „Anhalten“ stoppt die automatische Drehung. „Zurücksetzen“ oder die Taste 0 stellt die Ausgangsansicht wieder her. Escape oder das Kreuz schließt die Ansicht.
+
+Darstellung und Leistung
+------------------------
+WebGL 2 berechnet Licht und Materialien für die dreidimensionalen Modelle. Wenn WebGL 2 fehlt oder der Grafikkontext verloren geht, stehen pro Objekt 32 vorberechnete Ansichten für die horizontale Drehung bereit. Freies Kippen, dynamisches Licht und bewegliche Einzelteile benötigen WebGL 2. Die Ersatzansicht bewegt bei Buch und Kompass das ganze Objekt.
+
+Mit „Direkt zu den Angeboten“ überspringst du die ganze Sequenz. „Bewegung aus“ zeigt den ruhigen Einstieg. Bei sehr wenig Platz oder systemweit reduzierter Bewegung erscheint die ruhige Ansicht automatisch.
+
+Prüfstand
+---------
+Geometrie und Grafikprogramme wurden mit OpenGL ES geprüft. Die Bedienlogik wurde mit simulierten Scrollbewegungen samt Richtungswechsel, Regler, Großansicht und Ruhemodus getestet. HTML-Texte und bestehende lokale Medien und Dokumente wurden mit der Lichterwerkstatt abgeglichen. Der Sichttest im Live-Browser war in dieser Umgebung nicht verfügbar. Vor einer Veröffentlichung empfiehlt sich eine Kontrolle auf den vorgesehenen Smartphones und Desktop-Browsern.

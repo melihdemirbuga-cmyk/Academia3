@@ -1,0 +1,270 @@
+/* DEIN WEG. DEIN BERLIN. — deliberate movement, original assets, no third-party runtime. */
+:root{--journey-ink:#172a38;--journey-paper:#fffaf0;--journey-yellow:#fbd047;--journey-mint:#b8dfd3;--journey-lav:#e1d8f6;--journey-ease:cubic-bezier(.22,.8,.25,1);--journey-line:#d8d1c1}
+[hidden]{display:none!important}
+:where(button,a,input,summary):focus-visible{outline:3px solid #1469aa;outline-offset:4px}
+.reiseReading{position:fixed;inset:0 0 auto;height:4px;background:#172a3814;z-index:1000;pointer-events:none}
+.reiseReading i{display:block;width:100%;height:100%;background:#ffcf38;transform:scaleX(0);transform-origin:left center}
+.reiseMotion{border:1px solid currentColor;color:inherit;background:transparent;border-radius:100px;padding:8px 13px;font:inherit;font-size:.81rem;font-weight:650;cursor:pointer}
+.reiseMotion:disabled{opacity:.7;cursor:default}
+html.reise-ruhig{scroll-behavior:auto!important}
+html.reise-ruhig *,html.reise-ruhig *::before,html.reise-ruhig *::after{animation-duration:.001ms!important;animation-delay:0ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root){animation:160ms ease-out both vtOut}::view-transition-new(root){animation:250ms var(--journey-ease) both vtIn}@keyframes vtOut{to{opacity:.1}}@keyframes vtIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}}
+html.reise-ruhig::view-transition-old(root),html.reise-ruhig::view-transition-new(root){animation:none}
+.home-clear .hero{min-height:clamp(650px,95svh,950px)}
+.home-clear .hero .photographs{transform:translate3d(var(--r-px,0px),calc(var(--r-py,0px) + var(--r-scroll,0px)),0) scale(1.055);transition:transform .65s var(--journey-ease)}
+.home-clear .hero .photographs img{transform:scale(1.04);transition:opacity .55s ease,transform .95s var(--journey-ease)}
+.home-clear .hero .photographs img.show{transform:scale(1)}
+.home-clear .hero .shade{background:linear-gradient(90deg,#0e202ae8 0%,#10232ebd 36%,#10232e1c 74%),linear-gradient(0deg,#112a36b2,transparent 30%)}
+.home-clear .hero .intro{position:relative;z-index:2}
+.home-clear .hero .base{z-index:2}
+.reiseHeroRoute{position:absolute;inset:0;pointer-events:none;z-index:1;opacity:.93}
+.reiseHeroRoute svg{width:100%;height:100%;overflow:hidden}
+.reiseHeroRoute .reiseGhost{fill:none;stroke:#f6e8c2;stroke-width:1.9;stroke-dasharray:3 9;opacity:.5}
+#reisePath{fill:none;stroke:#fbd55d;stroke-width:3.3;stroke-linecap:round;filter:drop-shadow(0 1px 5px #34251166)}
+#reiseJet{filter:drop-shadow(0 9px 5px #122a3850)}
+.home-clear .hero .lcActions{gap:12px 16px;flex-wrap:wrap}
+.reiseStart{display:inline-flex;align-items:center;gap:8px;border:1px solid currentColor;color:#fff4d6;background:#142b3957;border-radius:100px;padding:10px 15px;font:inherit;font-size:.91rem;line-height:1.15;font-weight:700;cursor:pointer;transition:background .22s,color .22s,transform .22s}
+.reiseStartIcon{display:grid;place-items:center;flex:none;border-radius:50%;width:26px;height:26px;background:#ffcf38;color:#192c38;font-size:1.15rem}
+.reiseStart:hover{background:#ffcf38;color:#172a38;transform:translateY(-2px)}
+.reiseRail{position:fixed;right:13px;top:50%;transform:translateY(-50%);z-index:30;background:#fffaf0f0;border:1px solid #d5ccad;box-shadow:0 7px 25px #152b3210;border-radius:22px;padding:9px 7px;display:grid;gap:3px}
+.reiseRailLine{position:absolute;right:14px;top:20px;bottom:20px;width:2px;background:#ddd5c4;overflow:hidden}
+.reiseRailLine::after{content:"";display:block;width:100%;height:var(--trav,0%);background:#bb7b0b}
+.reiseRail a{position:relative;isolation:isolate;text-align:right;font-size:.69rem;color:#172a38;font-weight:720;display:flex;justify-content:flex-end;align-items:center;gap:7px;min-height:27px;padding:4px 3px;text-decoration:none}
+.reiseRail a i{width:9px;height:9px;border-radius:50%;background:#fffaf0;border:1.5px solid #ac9254;display:block;flex:none}
+.reiseRail a.current{color:#172a38;background:#fbd047;border-radius:8px;padding-inline:5px}
+.reiseRail a.current i{background:#172a38;border-color:#172a38}
+@media(max-width:1260px){.reiseRail{display:none}}
+@media(min-width:1000px){.home-clear .offers,.home-clear .club,.home-clear .home-news,.home-clear .involve{position:relative;overflow:clip}
+.home-clear .offers .wrap,.home-clear .club .wrap,.home-clear .home-news .wrap,.home-clear .involve .wrap{position:relative;z-index:1}
+.home-clear .offers::after,.home-clear .club::after,.home-clear .home-news::after,.home-clear .involve::after{content:"";position:absolute;right:-175px;width:420px;height:440px;top:-150px;border:1.5px dashed #beaa756f;border-radius:50%;pointer-events:none}}
+.home-clear .catalog .poster{transition:transform .38s var(--journey-ease)}
+.home-clear .catalog:has(.row button:hover) .poster{transform:rotate(-1deg) translateY(-5px)}
+/* cinematic tour: optional, large photography, one chapter at a time */
+.reiseTour,.reiseLightbox{padding:0;border:0;color:#fffaf0;background:#152733;max-width:none;max-height:none;overflow:auto;box-shadow:0 25px 100px #08161f88}
+.reiseTour{width:min(1200px,94vw);height:min(820px,93dvh);border-radius:24px}
+.reiseTour::backdrop,.reiseLightbox::backdrop{background:#091820d9;backdrop-filter:blur(8px)}
+.tourShell{display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:100%;height:100%;background:#112733}
+.tourTop{display:flex;align-items:center;justify-content:space-between;padding:15px 25px;gap:20px}
+.tourMark{font-size:clamp(17px,2.4vw,25px);font-weight:780;letter-spacing:-.035em}
+.reiseClose{display:grid;place-items:center;width:45px;height:45px;border:1px solid #efe8d8a1;border-radius:50%;background:transparent;color:inherit;font-size:30px;line-height:1;cursor:pointer;flex:none}
+.reiseClose:hover{background:#ffcf38;color:#172a38;border-color:#ffcf38}
+.tourStage{position:relative;min-height:330px;isolation:isolate;overflow:hidden;border-radius:10px;margin:0 18px;background:#33404a}
+.tourPhoto,.tourShade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:-1}
+.tourShade{background:linear-gradient(90deg,#102430ec,#102430a0 39%,#10243010 85%),linear-gradient(0deg,#10243099,transparent 60%);z-index:0}
+.tourCopy{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;height:100%;max-width:720px;padding:clamp(24px,5vw,70px)}
+.tourSmall{font-weight:750;color:var(--station,#fbd047);margin-bottom:18px;font-size:clamp(14px,1.35vw,18px)}
+.tourCopy h2{color:#fffaf0;font:780 clamp(42px,5.9vw,88px)/.98 'DM Sans',system-ui,sans-serif;letter-spacing:-.075em;margin:0 0 20px;max-width:12ch}
+.tourCopy p{font-size:clamp(16px,1.5vw,21px);line-height:1.5;max-width:35ch;margin:0 0 24px;color:#fffaf0}
+.tourLinks{display:flex;flex-wrap:wrap;gap:10px}
+.tourLink{background:var(--station,#fbd047);padding:11px 15px;border-radius:100px;color:#172a38!important;font-weight:750;font-size:.95rem;text-decoration:none}
+.tourLink:hover{filter:brightness(.93);transform:translateY(-2px)}
+.tourNav{padding:15px 25px 23px;display:flex;align-items:center;gap:16px}
+.tourArrow{display:grid;place-items:center;border:1px solid currentColor;border-radius:50%;height:44px;width:44px;min-width:44px;line-height:1;background:transparent;color:inherit;cursor:pointer;font:700 21px/1 system-ui}
+.tourArrow:hover{background:#fbd047;color:#172a38;border-color:#fbd047}.tourArrow:disabled{opacity:.27;cursor:default}
+.tourTrack{flex:1;min-width:0}
+.tourTimeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;gap:5px}
+.tourTimeline::before{content:"";position:absolute;top:10px;left:8%;right:8%;height:1px;background:#c9d8d293}
+.tourStop{border:0;background:transparent;color:#cbd9dc;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 1px 8px;font:inherit;font-size:clamp(10px,1.22vw,14px);cursor:pointer;z-index:1;min-height:41px;overflow-wrap:anywhere}
+.tourStop i{display:block;background:#233b46;border:2px solid #cbd9dc;border-radius:50%;width:13px;height:13px;flex:none;transition:transform .25s,background .25s}
+.tourStop.chosen{color:#ffdc69;font-weight:750}.tourStop.chosen i{background:#ffdc69;border-color:#ffdc69;transform:scale(1.32)}
+.tourRange{display:block;width:100%;height:22px;accent-color:#ffcf38;cursor:ew-resize}
+.worldTour .reiseStart{color:#172a38;background:#fffaf0}
+.worldTour .reiseStart:hover{background:#fbd047}
+/* photo-based spatial directory */
+.reiseWorld{margin:0 0 60px;padding:clamp(20px,3vw,42px);border:1px solid #d8d1c3;border-radius:26px 52px 25px 25px;background:#f0ebda;color:#172a38}
+.worldHead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px}
+.worldHead h2{margin:0!important;font-size:clamp(33px,4vw,62px)!important;letter-spacing:-.055em}
+.worldHead p{margin:8px 0 0;max-width:46ch}
+.worldSkip{font-weight:720;white-space:nowrap;font-size:.9rem}
+.worldFilters,.reiseYears{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.worldFilters button,.reiseYears button,.memoryThumbs button,.timerOptions button,.timerControls button,.chapterActions button,.reiseTool>button,.memoryToggle{min-height:42px;border:1px solid #7d8277;border-radius:100px;padding:8px 15px;background:#fffaf0;color:#172a38;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;transition:background .2s,transform .2s}
+.worldFilters button:hover,.reiseYears button:hover,.memoryThumbs button:hover,.timerOptions button:hover,.timerControls button:hover,.chapterActions button:hover,.memoryToggle:hover{background:#fbd047}
+.worldFilters button[aria-pressed=true],.reiseYears button[aria-pressed=true],.memoryThumbs button[aria-pressed=true],.timerOptions button[aria-pressed=true],.memoryToggle[aria-pressed=true]{background:#172a38;color:#fffaf0;border-color:#172a38}
+.worldLayout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(245px,1fr);gap:18px;align-items:start}
+.worldGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:stretch}
+.worldTile{border:2px solid transparent;border-radius:9px 19px 9px 9px;background:var(--tile);min-width:0;padding:5px;cursor:pointer;text-align:left;color:#172a38;position:relative;transform:rotate(var(--tilt,0deg));transition:transform .3s var(--journey-ease),box-shadow .3s,border .2s}
+.worldTile:nth-child(3n+1){--tilt:-1.3deg}.worldTile:nth-child(3n+2){--tilt:1deg}
+.worldTile img{width:100%;height:auto;aspect-ratio:1.6;object-fit:cover;border-radius:6px 13px 6px 6px;display:block}
+.worldTile span{display:block;font:800 clamp(12px,1.3vw,16px)/1.2 'DM Sans',system-ui,sans-serif;padding:9px 5px;overflow-wrap:anywhere}
+.worldTile:hover,.worldTile[aria-pressed=true]{transform:translateY(-4px) rotate(0deg);box-shadow:0 9px 14px #172a3830;border-color:#172a38}
+.worldLayout .worldPreview{position:sticky;top:100px;display:flex;flex-direction:column;padding:10px 10px 23px;background:var(--tile,#fbd047);border-radius:15px 29px 15px 15px;overflow:hidden;min-width:0}
+.worldPreview img{width:100%;aspect-ratio:1.08;object-fit:cover;display:block;border-radius:11px 23px 10px 10px}
+.worldPreview span{padding:16px 10px 0;font-weight:650;font-size:.9rem}
+.worldPreview h3{margin:5px 10px 16px!important;font-size:clamp(24px,3vw,41px)!important;line-height:1.05;letter-spacing:-.045em}
+.worldGo{align-self:flex-start;border-radius:100px;background:#172a38;color:#fffaf0!important;padding:10px 16px;margin:0 10px;font-weight:750;text-decoration:none}
+.worldTour{margin-top:22px}
+#angebotsliste{scroll-margin-top:100px}
+/* Main navigation and content details. */
+.navgrid a{transition:background .22s,transform .22s}
+.navgrid a:hover,.navgrid a:focus-visible{transform:translateX(3px)}
+.reiseOutline{width:min(90%,1120px);margin:18px auto 0;border-bottom:1px solid #c7c9bd;color:#172a38;padding:0 0 13px}
+.reiseOutline>summary{cursor:pointer;font-weight:760;font-size:1rem;padding:10px 0;list-style-position:inside}
+.reiseOutlineLinks{display:flex;flex-wrap:wrap;gap:8px}
+.reiseOutlineLinks a{border:1px solid #c7c9bd;border-radius:100px;background:#fffaf0;font-size:.91rem;padding:9px 14px;text-decoration:none!important;color:#172a38;font-weight:650}
+.reiseOutlineLinks a:hover{background:#fbd047}
+main h2[id],main h3[id]{scroll-margin-top:108px}
+.reiseZoom{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in;border-radius:inherit;color:#fffaf0;text-align:left;overflow:hidden}
+.reiseZoom img{display:block;width:100%;transition:transform .55s var(--journey-ease)}
+.reiseZoom:hover img{transform:scale(1.035)}
+.zoomBadge{position:absolute;bottom:10px;right:10px;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#172a38d9;color:#fffaf0;font-size:20px;line-height:1;box-shadow:0 4px 15px #172a3820}
+.reiseLightbox{width:min(1060px,94vw);max-height:92dvh;border-radius:16px;color:#fffaf0}
+.lightContent{padding:15px 20px 20px}
+.lightBar,.lightControls{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.lightImage{display:block;margin:10px auto;max-width:100%;max-height:68dvh;object-fit:contain}
+.lightCaption{flex:1;text-align:center;font-size:.92rem;line-height:1.45;color:#e8e6d9}
+.lightStatus{font-size:1rem;font-weight:700}
+.lightControls .tourArrow{flex:none}
+.reiseYears{margin:15px 0 28px}
+.reiseChronik .entry.story{position:relative;border-left:2px solid #bdab72;padding-left:clamp(18px,3.8vw,48px)}
+.reiseChronik .entry.story::before{content:"";position:absolute;left:-7px;top:32px;width:11px;height:11px;border:1px solid #a87c15;border-radius:50%;background:#fbd047}
+.reiseArchiveTrack{position:relative;gap:14px!important}
+.reiseArchiveTrack a{display:flex;align-items:center;gap:8px;position:relative}
+.archiveDot{width:11px;height:11px;background:#fbd047;border:1px solid #c09522;display:block;border-radius:50%;flex:none}
+.reiseArchiveTrack a[aria-current=location]{background:#172a38;color:#fffaf0;border-color:#172a38}
+.chapterActions{display:flex;justify-content:flex-end;margin-bottom:13px}
+.reiseRecSearch{padding:16px 0;display:flex;align-items:end;justify-content:space-between;gap:12px;color:#172a38;margin-bottom:12px;border-bottom:1px solid #cac5b4}
+.reiseRecSearch label{display:grid;gap:6px;font-weight:740;font-size:.9rem;flex:1;max-width:470px}
+.reiseRecSearch input{width:100%;border:1px solid #b2b9ae;border-radius:100px;padding:12px 16px;background:#fffaf0;color:#172a38;font:inherit;min-width:0}
+.reiseRecSearch span{font-size:.86rem;font-weight:650}
+.lcJourneyNav{display:flex;flex-wrap:wrap;gap:10px;margin:26px auto 0;justify-content:center}
+.lcJourneyNav a{background:#fffaf0;color:#172a38;border:1px solid #8e814c;padding:11px 18px;border-radius:100px;font-weight:730;text-decoration:none}
+.lcJourneyNav a:hover{background:#172a38;color:#fffaf0}
+.memoryControls{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 24px}
+.memoryThumbs,.memoryNav{display:none;align-items:center;flex-wrap:wrap;gap:8px}
+.memoryControls.filmOn .memoryThumbs,.memoryControls.filmOn .memoryNav{display:flex}
+.memoryStatus{font-weight:700;min-width:42px;text-align:center}
+.lcExperienceGrid.memoryFilm{display:block!important;max-width:960px;margin-inline:auto}
+.lcExperienceGrid.memoryFilm .lcMemory{transform:none!important;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:center;overflow:hidden;border-radius:22px 40px 22px 22px;padding:0!important;background:#fffaf0}
+.lcExperienceGrid.memoryFilm .lcMemory figure{margin:0;aspect-ratio:1.45;overflow:hidden}
+.lcExperienceGrid.memoryFilm .lcMemory figure img{height:100%;object-fit:cover}
+.lcExperienceGrid.memoryFilm .lcMemoryCopy{padding:clamp(18px,4vw,48px)}
+.lcExperienceGrid.memoryFilm .lcMemory[hidden]{display:none!important}
+.finderJourney{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:14px 0 18px}
+.finderJourney i{display:block;height:5px;border-radius:8px;background:#d7d2c7;transition:background .3s}
+.finderJourney i.passed{background:#182f3b}
+#finder #finderList button{transition:transform .2s,border .2s,background .2s}
+#finder #finderList button:hover{transform:translateX(5px)}
+.reiseTool{padding:18px 22px;margin-top:30px;border:1px solid #b7c8b7;border-radius:20px 31px 20px 20px;background:#e8eee1;color:#172a38}
+.reiseTool>summary{font-size:1.18rem;font-weight:780;cursor:pointer;padding:7px 0}
+.studyList{display:grid;gap:7px;margin:13px 0}
+.studyList label{display:flex;align-items:center;gap:13px;font-weight:650;padding:9px 5px;border-bottom:1px solid #c4cfbf;cursor:pointer}
+.studyList input{width:20px;height:20px;accent-color:#172a38;flex:none}
+.studyList label:has(input:checked) span{text-decoration:line-through;color:#55685d}
+.reiseTool progress{width:100%;accent-color:#172a38}
+.studyProgress,.readStatus{font-size:.92rem;margin:10px 0 15px}
+.readTimer{display:block;font-size:clamp(44px,6vw,72px);line-height:1.1;letter-spacing:-.075em;font-weight:780;font-variant-numeric:tabular-nums;margin:14px 0;color:#172a38}
+.timerOptions,.timerControls{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.timerControls button:first-child{background:#172a38;color:#fffaf0}
+@media(prefers-reduced-motion:no-preference){
+ .reiseReveal.reiseArrived{animation:reiseEnter .55s var(--journey-ease) both}
+ .reiseReveal.editorialPhoto.reiseArrived,.reiseReveal.reportFeature.reiseArrived{animation:reisePhoto .72s var(--journey-ease) both}
+ @keyframes reiseEnter{from{transform:translateY(12px)}to{transform:none}}
+ @keyframes reisePhoto{from{clip-path:inset(5% 7% 5% 4% round 20px)}to{clip-path:inset(0 round 20px)}}
+}
+html.reise-ruhig .reiseHeroRoute{opacity:.5}
+html.reise-ruhig .home-clear .hero .photographs{transform:none}
+@media(max-width:800px){
+ .reiseHeroRoute svg{opacity:.50}
+ .reiseWorld{padding:20px 15px;border-radius:20px 36px 20px 20px}
+ .worldLayout{grid-template-columns:1fr}
+ .worldLayout .worldPreview{position:relative;top:auto;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr;gap:0 10px;padding:8px}
+ .worldPreview img{grid-row:1/4;aspect-ratio:1}
+ .worldPreview span{padding:8px 5px 0}
+ .worldPreview h3{margin:5px!important}
+ .worldGo{align-self:end;margin:6px 4px;padding:10px;font-size:.87rem;justify-self:start}
+ .worldHead{align-items:flex-start;flex-direction:column;gap:8px}
+}
+@media(max-width:650px){
+ .home-clear .hero{min-height:max(640px,95svh);padding-bottom:91px}
+ .home-clear .hero .intro{margin-top:clamp(160px,24svh,235px)}
+ .home-clear .hero .shade{background:linear-gradient(180deg,#0e2634a1,transparent 18%,#13293761 35%,#10242dd9 66%,#10242df5)}
+ .reiseHeroRoute{opacity:.6;overflow:hidden}
+ .reiseHeroRoute svg{width:160%;position:absolute;left:-60%}
+ .home-clear .hero .lcActions{gap:8px 12px}
+ .reiseStart{font-size:.82rem;padding:7px 10px}
+ .reiseStartIcon{width:24px;height:24px}
+ .reiseTour{width:100%;height:100dvh;border-radius:0}
+ .tourShell{grid-template-rows:auto minmax(0,1fr) auto}
+ .tourTop{padding:11px 15px}
+ .tourStage{margin:0 10px;min-height:300px}
+ .tourCopy{justify-content:flex-end;padding:20px 19px 25px}
+ .tourCopy h2{font-size:clamp(39px,11vw,60px);margin-bottom:13px}
+ .tourCopy p{margin-bottom:17px}
+ .tourSmall{margin-bottom:9px}
+ .tourShade{background:linear-gradient(0deg,#102430f5 0%,#102430df 33%,#10243020 83%)}
+ .tourPhoto{object-position:center}
+ .tourNav{padding:9px 11px max(16px,env(safe-area-inset-bottom));gap:8px}
+ .tourArrow{height:40px;width:40px;min-width:40px}
+ .tourTimeline{gap:2px}.tourStop{font-size:9px;min-height:40px;line-height:1.1}
+ .tourTimeline::before{top:10px}
+ .tourLink{padding:9px 12px;font-size:.83rem}
+ .worldGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .worldTile span{font-size:.92rem}
+ .worldFilters,.reiseYears{gap:6px}
+ .worldFilters button,.reiseYears button,.memoryThumbs button{padding:7px 11px;font-size:.82rem}
+ .reiseRecSearch{flex-wrap:wrap;align-items:start}
+ .reiseRecSearch label{flex:1 1 100%;max-width:100%}
+ .lcExperienceGrid.memoryFilm .lcMemory{display:block}
+ .lcExperienceGrid.memoryFilm .lcMemory figure{aspect-ratio:1.55}
+ .memoryControls{gap:10px}
+ .lightContent{padding:10px}
+ .lightControls{gap:8px}
+ .lightCaption{font-size:.79rem}
+}
+@media(max-height:500px) and (orientation:landscape){.reiseTour{height:98dvh;overflow:auto}.tourShell{height:auto}.tourStage{min-height:320px}.tourCopy h2{font-size:43px}.tourCopy{padding:20px}}
+@media print{.reiseReading,.reiseRail,.reiseMotion,.reiseTour,.reiseLightbox,.reiseOutline,.reiseHeroRoute,.reiseStart,.zoomBadge,.worldTour,.reiseWorld,.chapterActions,.reiseYears,.reiseRecSearch,.memoryControls,.lcJourneyNav,.reiseTool{display:none!important}}
+/* The original sheet has global header-nav styles. Scope the new navigators explicitly. */
+.reiseRail{left:auto;width:max-content;max-height:unset;overflow:visible;flex-direction:column;box-shadow:0 7px 25px #152b3210;align-items:stretch}
+.reiseOutlineLinks,.lcJourneyNav,.archiveJump{position:static;inset:auto;transform:none;width:auto;max-height:none;overflow:visible;flex-direction:row;align-items:center;background:transparent;box-shadow:none;padding:0}
+.lcJourneyNav{margin:26px auto 0}
+.reiseOutlineLinks{gap:8px;font-size:1rem}
+.reiseRail a::after,.reiseOutlineLinks a::after,.lcJourneyNav a::after,.archiveJump a::after{display:none}
+.reiseRecSearch{grid-column:1/-1}
+.tourCopy h2,.worldTile span{font-family:DM,system-ui,sans-serif}
+.reiseWorld #world-title{scroll-margin-top:100px}
+.worldPreview{scroll-margin-top:105px}
+@media(min-width:1000px){.home-clear .offers,.home-clear .club,.home-clear .home-news,.home-clear .involve{overflow:visible}.home-clear .block::after{max-width:175px;right:0;border-radius:100% 0 0 100%;height:330px;top:-50px}}
+@media(min-width:1261px){.home-clear .block:not(footer){padding-right:clamp(115px,9vw,165px)}}
+@media(max-width:1260px){.reiseRail{display:none}}
+/* Scroll-driven movement is purely progressive enhancement, and never obscures text. */
+@supports ((animation-timeline: view()) and (animation-range: entry)){
+ @media(prefers-reduced-motion:no-preference) and (min-width:751px){
+  .home-clear .reportFeature figure img,.home-clear .ideaVisual img{animation:reisePictureScroll linear both;animation-timeline:view();animation-range:entry 0% exit 90%}
+  @keyframes reisePictureScroll{from{transform:scale(1.09) translateY(-2%)}to{transform:scale(1.02) translateY(2%)}}
+  .inside .editorialPhoto img{animation:reiseEditorialScroll linear both;animation-timeline:view();animation-range:entry 20% exit 100%}
+  @keyframes reiseEditorialScroll{from{transform:scale(1.035)}to{transform:scale(1.12)}}
+  .home-clear .block .label:before{animation:reiseLabelSpin linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+  @keyframes reiseLabelSpin{from{transform:rotate(-60deg)}to{transform:rotate(0)}}
+ }
+}
+.home-clear .homeGuide .futureSteps{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.home-clear .homeGuide .futureSteps button{position:relative;display:inline-flex;align-items:center;gap:7px;min-height:44px}
+.home-clear .homeGuide .futureSteps button::before{content:"";width:10px;height:10px;border:1px solid currentColor;border-radius:50%;display:block;background:transparent}
+.home-clear .homeGuide .futureSteps button[aria-pressed=true]::before{background:#ffcf38;border-color:#ffcf38}
+.home-clear .homeGuide .futureResult{border-left:4px solid #c69320;border-radius:12px 25px 12px 12px}
+@media(max-width:650px){.reiseOutlineLinks,.lcJourneyNav,.archiveJump{gap:7px}.lcJourneyNav a,.archiveJump a{font-size:.87rem;padding:9px 12px}}
+.challengeTool{max-width:740px;margin:32px auto 0}
+.challengeTool h3{margin:18px 0!important;font-size:clamp(23px,3vw,34px)!important}
+.challengeAnswer{display:grid;gap:6px;max-width:240px;font-weight:720}
+.challengeAnswer input{border:1px solid #798c80;border-radius:12px;padding:12px;background:#fffaf0;color:#172a38;font:inherit;width:100%}
+.projectFilter{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:25px}
+.projectFilter button{border:1px solid #aeb8a9;border-radius:100px;background:#fffaf0;padding:8px 13px;font:inherit;font-weight:700;font-size:.9rem;min-height:42px}
+.projectFilter button[aria-pressed=true]{background:#172a38;color:#fffaf0}
+.projectFilterStatus{font-size:.84rem;margin-left:4px}
+.savedDialog{border:0;border-radius:22px 40px 22px 22px;background:#fffaf0;color:#172a38;padding:24px;width:min(550px,94vw);max-height:88dvh;overflow:auto;box-shadow:0 20px 70px #172a3855}
+.savedDialog::backdrop{background:#172a38ac}
+.savedTop{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:12px}
+.savedTop h2{font-size:clamp(29px,4vw,47px)!important;letter-spacing:-.05em}
+.savedTop .reiseClose{border-color:#172a38}
+.savedDialog>p{font-size:.98rem;line-height:1.55}
+.savedList{margin:19px 0;display:grid;gap:8px}
+.savedRow{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:10px 0;border-bottom:1px solid #c8c8bc}
+.savedRow a{font-weight:730}
+.savedRow button,.savedDialog>button{border:1px solid #a9ae9e;border-radius:100px;padding:8px 13px;font-size:.86rem;font-weight:650;flex:none}
+.savedRow button:hover,.savedDialog>button:hover{background:#fbd047}
+@media print{.projectFilter,.savedDialog,.reiseMotion{display:none!important}.reading>*[hidden]{display:initial!important}}
+.yearChapter>summary{justify-content:flex-start;gap:15px}
+.yearChapter>summary .chapterHeading{flex:1}
+.chapterThumb{width:clamp(72px,10vw,142px);aspect-ratio:1.55;object-fit:cover;border-radius:8px 18px 8px 8px;display:block;flex:none;transform:rotate(-2deg);box-shadow:0 6px 12px #172a381b}
+.yearChapter[open] .chapterThumb{transform:none}
+@media(max-width:500px){.chapterThumb{width:66px}.yearChapter>summary{gap:10px}.chapterHeading strong{font-size:20px}.chapterHeading span{font-size:.89rem}.chapterToggle{width:30px;height:30px}}
